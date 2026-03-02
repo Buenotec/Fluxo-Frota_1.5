@@ -1,0 +1,5 @@
+{
+  "name": "FleetFlow Analyzer",
+  "description": "Responsive dashboard for real fuel consumption (KM/L) analysis, crossing fleet operations and fuel transaction data.",
+  "requestFramePermissions": []
+}
